@@ -131,7 +131,7 @@
 
                         <button
                             type="submit"
-                            class="app-button-primary w-full"
+                            class="app-button-primary w-full cursor-pointer"
                         >
                             Iniciar sesión
                             <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -141,7 +141,7 @@
 
                         <button
                             type="button"
-                            class="app-button-secondary w-full"
+                            class="app-button-secondary w-full cursor-pointer"
                         >
                             Registrarse
                         </button>

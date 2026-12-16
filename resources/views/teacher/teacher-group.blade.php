@@ -28,7 +28,7 @@
                 <button
                     type="button"
                     onclick="document.getElementById('create-group-modal').classList.remove('hidden')"
-                    class="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:-translate-y-0.5 hover:bg-[#127257] hover:shadow-md focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                    class="inline-flex min-h-12 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:-translate-y-0.5 hover:bg-[#127257] hover:shadow-md focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                 >
                     <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/>
@@ -218,7 +218,7 @@
                             <button
                                 type="button"
                                 onclick="document.getElementById('edit-group-modal-{{ $group->id }}').classList.remove('hidden')"
-                                class="mt-6 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-4 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                                class="mt-6 inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-4 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                             >
                                 <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M12 20h9"/>
@@ -248,7 +248,7 @@
                         <button
                             type="button"
                             onclick="document.getElementById('create-group-modal').classList.remove('hidden')"
-                            class="mt-6 inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                            class="mt-6 inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                         >
                             <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/>
@@ -271,7 +271,7 @@
             aria-labelledby="edit-group-title-{{ $group->id }}"
         >
             <div
-                class="fixed inset-0 bg-[#173d31]/50 backdrop-blur-sm"
+                class="fixed inset-0 cursor-pointer bg-[#173d31]/50 backdrop-blur-sm"
                 onclick="document.getElementById('edit-group-modal-{{ $group->id }}').classList.add('hidden')"
             ></div>
 
@@ -297,7 +297,7 @@
                             <button
                                 type="button"
                                 onclick="document.getElementById('edit-group-modal-{{ $group->id }}').classList.add('hidden')"
-                                class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#e3eee8] bg-white text-xl text-[#789287] transition hover:border-[#b5ebd2] hover:bg-[#effbf6] hover:text-[#127257]"
+                                class="inline-flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#e3eee8] bg-white text-xl text-[#789287] transition hover:border-[#b5ebd2] hover:bg-[#effbf6] hover:text-[#127257]"
                                 aria-label="Cerrar ventana"
                             >
                                 &times;
@@ -305,8 +305,7 @@
                         </div>
                     </div>
 
-                    <form class="space-y-6 p-5 sm:p-7" action="#" method="POST">
-                        @csrf
+                    <div class="space-y-6 p-5 sm:p-7">
 
                         {{-- Alumnos actuales --}}
                         <div>
@@ -323,7 +322,7 @@
                                 <button
                                     type="button"
                                     onclick="document.getElementById('add-student-modal-{{ $group->id }}').classList.remove('hidden')"
-                                    class="inline-flex min-h-10 shrink-0 items-center justify-center gap-1.5 rounded-xl border border-[#c9ead8] bg-white px-3 py-2 text-xs font-bold text-[#127257] transition hover:bg-[#effbf6] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
+                                    class="inline-flex min-h-10 shrink-0 cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-[#c9ead8] bg-white px-3 py-2 text-xs font-bold text-[#127257] transition hover:bg-[#effbf6] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
                                 >
                                     <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/>
@@ -382,13 +381,7 @@
                             </ul>
                         </div>
 
-                        <button
-                            type="submit"
-                            class="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
-                        >
-                            Guardar cambios
-                        </button>
-                    </form>
+                    </div>
                 </section>
             </div>
         </div>
@@ -402,7 +395,7 @@
             aria-labelledby="add-student-title-{{ $group->id }}"
         >
             <div
-                class="fixed inset-0 bg-[#173d31]/50 backdrop-blur-sm"
+                class="fixed inset-0 cursor-pointer bg-[#173d31]/50 backdrop-blur-sm"
                 onclick="document.getElementById('add-student-modal-{{ $group->id }}').classList.add('hidden')"
             ></div>
 
@@ -428,7 +421,7 @@
                             <button
                                 type="button"
                                 onclick="document.getElementById('add-student-modal-{{ $group->id }}').classList.add('hidden')"
-                                class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#e3eee8] bg-white text-xl text-[#789287] transition hover:bg-[#effbf6]"
+                                class="inline-flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#e3eee8] bg-white text-xl text-[#789287] transition hover:bg-[#effbf6]"
                                 aria-label="Cerrar ventana"
                             >
                                 &times;
@@ -451,7 +444,7 @@
                                             type="checkbox"
                                             name="student_ids[]"
                                             value="{{ $student->id }}"
-                                            class="h-4 w-4 rounded border-[#c8d9cf] text-[#168d6b] focus:ring-[#5dc9a0]"
+                                            class="h-4 w-4 cursor-pointer rounded border-[#c8d9cf] text-[#168d6b] focus:ring-[#5dc9a0]"
                                         >
 
                                         <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white text-xs font-bold text-[#168d6b] shadow-sm">
@@ -472,7 +465,7 @@
 
                         <button
                             type="submit"
-                            class="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                            class="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                         >
                             <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/>
@@ -494,7 +487,7 @@
         aria-labelledby="create-group-title"
     >
         <div
-            class="fixed inset-0 bg-[#173d31]/50 backdrop-blur-sm"
+            class="fixed inset-0 cursor-pointer bg-[#173d31]/50 backdrop-blur-sm"
             onclick="document.getElementById('create-group-modal').classList.add('hidden')"
         ></div>
 
@@ -520,7 +513,7 @@
                         <button
                             type="button"
                             onclick="document.getElementById('create-group-modal').classList.add('hidden')"
-                            class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#e3eee8] bg-white text-xl text-[#789287] transition hover:bg-[#effbf6]"
+                            class="inline-flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#e3eee8] bg-white text-xl text-[#789287] transition  hover:bg-[#effbf6]"
                             aria-label="Cerrar ventana"
                         >
                             &times;
@@ -551,7 +544,7 @@
 
                     <button
                         type="submit"
-                        class="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                        class="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                     >
                         <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/>

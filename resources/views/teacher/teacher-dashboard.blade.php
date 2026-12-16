@@ -27,7 +27,7 @@
                 <button
                     type="button"
                     onclick="document.getElementById('create-class-modal').classList.remove('hidden')"
-                    class="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:-translate-y-0.5 hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                    class="inline-flex min-h-12 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:-translate-y-0.5 hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                 >
                     <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/>
@@ -59,7 +59,7 @@
                     </span>
                 </div>
 
-                <a href="{{ route('teacher.groups') }}" class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[#168d6b] transition hover:text-[#127257]">
+                <a href="{{ route('teacher.groups') }}" class="mt-5 inline-flex cursor-pointer items-center gap-2 text-sm font-bold text-[#168d6b] transition hover:text-[#127257]">
                     Gestionar grupos
                     <span aria-hidden="true">→</span>
                 </a>
@@ -85,7 +85,7 @@
                     </span>
                 </div>
 
-                <a href="{{ route('teacher.classes') }}" class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[#7967b5] transition hover:text-[#5e4b9d]">
+                <a href="{{ route('teacher.classes') }}" class="mt-5 inline-flex cursor-pointer items-center gap-2 text-sm font-bold text-[#7967b5] transition hover:text-[#5e4b9d]">
                     Ver clases
                     <span aria-hidden="true">→</span>
                 </a>
@@ -110,7 +110,7 @@
                     </span>
                 </div>
 
-                <a href="{{ route('teacher.justifications') }}" class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[#b96d48] transition hover:text-[#98613c]">
+                <a href="{{ route('teacher.justifications') }}" class="mt-5 inline-flex cursor-pointer items-center gap-2 text-sm font-bold text-[#b96d48] transition hover:text-[#98613c]">
                     Revisar solicitudes
                     <span aria-hidden="true">→</span>
                 </a>
@@ -225,7 +225,7 @@
                 </div>
 
                 <div class="border-t border-[#edf3ef] p-4 sm:px-5">
-                    <a href="{{ route('teacher.classes') }}" class="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-[#c9ead8] bg-white px-4 py-3 text-sm font-bold text-[#127257] transition hover:bg-[#effbf6] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]">
+                    <a href="{{ route('teacher.classes') }}" class="inline-flex min-h-11 w-full cursor-pointer items-center justify-center gap-2 rounded-xl border border-[#c9ead8] bg-white px-4 py-3 text-sm font-bold text-[#127257] transition hover:bg-[#effbf6] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]">
                         Ver todas las clases
                         <span aria-hidden="true">→</span>
                     </a>
@@ -305,7 +305,7 @@
 
             @if ($pendingJustifications->isNotEmpty())
                 <div class="border-t border-[#f5e4d9] p-4 sm:px-6 lg:px-7">
-                    <a href="{{ route('teacher.justifications') }}" class="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-[#f5d8c8] bg-white px-4 py-3 text-sm font-bold text-[#98613c] transition hover:bg-[#fff5eb] focus:outline-none focus:ring-4 focus:ring-[#ffe6d7] sm:w-auto">
+                    <a href="{{ route('teacher.justifications') }}" class="inline-flex min-h-11 w-full cursor-pointer items-center justify-center gap-2 rounded-xl border border-[#f5d8c8] bg-white px-4 py-3 text-sm font-bold text-[#98613c] transition hover:bg-[#fff5eb] focus:outline-none focus:ring-4 focus:ring-[#ffe6d7] sm:w-auto">
                         Revisar todos los justificantes
                         <span aria-hidden="true">→</span>
                     </a>
@@ -328,7 +328,7 @@
                     </p>
                 </div>
 
-                <a href="{{ route('teacher.groups') }}" class="inline-flex w-fit items-center gap-2 text-sm font-bold text-[#168d6b] transition hover:text-[#127257]">
+                <a href="{{ route('teacher.groups') }}" class="inline-flex w-fit cursor-pointer items-center gap-2 text-sm font-bold text-[#168d6b] transition hover:text-[#127257]">
                     Gestionar grupos
                     <span aria-hidden="true">→</span>
                 </a>

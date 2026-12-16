@@ -219,7 +219,7 @@
                             @if ($documentPath)
                                 <a
                                     href="{{ route('teacher.justifications.document', $justification) }}"
-                                    class="inline-flex min-h-11 w-full shrink-0 items-center justify-center gap-2 rounded-xl border border-[#c9ead8] bg-white px-4 py-2.5 text-sm font-bold text-[#127257] transition hover:border-[#83dbb8] hover:bg-[#effbf6] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7] sm:w-auto"
+                                    class="inline-flex min-h-11 w-full shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl border border-[#c9ead8] bg-white px-4 py-2.5 text-sm font-bold text-[#127257] transition hover:border-[#83dbb8] hover:bg-[#effbf6] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7] sm:w-auto"
                                 >
                                     <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0 4-4m-4 4-4-4M5 16v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/>
@@ -239,7 +239,7 @@
 
                                 <button
                                     type="submit"
-                                    class="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl border border-[#f0ceca] bg-white px-4 py-3 text-sm font-bold text-rose-700 transition hover:border-rose-300 hover:bg-rose-50 focus:outline-none focus:ring-4 focus:ring-rose-100"
+                                    class="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-xl border border-[#f0ceca] bg-white px-4 py-3 text-sm font-bold text-rose-700 transition hover:border-rose-300 hover:bg-rose-50 focus:outline-none focus:ring-4 focus:ring-rose-100"
                                 >
                                     <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="m7 7 10 10M17 7 7 17"/>
@@ -255,7 +255,7 @@
 
                                 <button
                                     type="submit"
-                                    class="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[#168d6b] px-4 py-3 text-sm font-bold text-white shadow-sm shadow-emerald-900/10 transition hover:bg-[#127257] hover:shadow-md focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                                    class="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-[#168d6b] px-4 py-3 text-sm font-bold text-white shadow-sm shadow-emerald-900/10 transition hover:bg-[#127257] hover:shadow-md focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                                 >
                                     <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4 4L19 6"/>

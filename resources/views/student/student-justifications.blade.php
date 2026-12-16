@@ -246,7 +246,7 @@
                     <button
                         type="button"
                         onclick="document.getElementById('justification-modal-{{ $attendance->id }}').classList.remove('hidden')"
-                        class="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-4 py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2] sm:w-auto"
+                        class="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-4 py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2] sm:w-auto"
                     >
                         <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M7 3.75h7l5 5v11.5a.75.75 0 0 1-.75.75h-11.5a.75.75 0 0 1-.75-.75v-15.75A.75.75 0 0 1 6.75 3.75Z"/>
@@ -285,7 +285,7 @@
                     <button
                         type="button"
                         onclick="document.getElementById('justification-modal-{{ $attendance->id }}').classList.add('hidden')"
-                        class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-xl text-[#789287] hover:bg-[#f7fbf8]"
+                        class="flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-xl text-xl text-[#789287] hover:bg-[#f7fbf8]"
                         aria-label="Cerrar ventana"
                     >
                         &times;
@@ -337,7 +337,7 @@
                             type="file"
                             name="document"
                             accept=".pdf,.jpg,.jpeg,.png"
-                            class="block w-full rounded-xl border border-[#dce8e2] bg-white text-sm text-[#466157] file:mr-4 file:border-0 file:bg-[#effbf6] file:px-4 file:py-3 file:font-semibold file:text-[#127257]"
+                            class="block w-full cursor-pointer rounded-xl border border-[#dce8e2] bg-white text-sm text-[#466157] file:mr-4 file:cursor-pointer file:border-0 file:bg-[#effbf6] file:px-4 file:py-3 file:font-semibold file:text-[#127257]"
                         >
 
                         <p class="mt-2 text-xs text-[#789287]">
@@ -353,14 +353,14 @@
                         <button
                             type="button"
                             onclick="document.getElementById('justification-modal-{{ $attendance->id }}').classList.add('hidden')"
-                            class="min-h-11 rounded-xl border border-[#e3eee8] px-5 py-3 text-sm font-bold text-[#466157] hover:bg-[#f7fbf8]"
+                            class="min-h-11 cursor-pointer rounded-xl border border-[#e3eee8] px-5 py-3 text-sm font-bold text-[#466157] hover:bg-[#f7fbf8]"
                         >
                             Cancelar
                         </button>
 
                         <button
                             type="submit"
-                            class="min-h-11 rounded-xl bg-[#168d6b] px-5 py-3 text-sm font-bold text-white hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                            class="min-h-11 cursor-pointer rounded-xl bg-[#168d6b] px-5 py-3 text-sm font-bold text-white hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                         >
                             Enviar justificante
                         </button>

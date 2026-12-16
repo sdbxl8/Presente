@@ -95,7 +95,7 @@
                 {{-- Acceso al escáner existente --}}
                 <a
                     href="{{ route('student.scan') }}"
-                    class="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:-translate-y-0.5 hover:bg-[#127257] hover:shadow-md focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                    class="inline-flex min-h-12 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:-translate-y-0.5 hover:bg-[#127257] hover:shadow-md focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                 >
                     <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/>
@@ -258,7 +258,7 @@
 
                     <a
                         href="{{ route('student.justifications') }}"
-                        class="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-xl border border-[#f5d8c8] bg-white px-4 py-3 text-sm font-bold text-[#98613c] transition hover:bg-[#fff0e7] focus:outline-none focus:ring-4 focus:ring-[#ffe6d7]"
+                        class="inline-flex min-h-11 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl border border-[#f5d8c8] bg-white px-4 py-3 text-sm font-bold text-[#98613c] transition hover:bg-[#fff0e7] focus:outline-none focus:ring-4 focus:ring-[#ffe6d7]"
                     >
                         Ver justificantes
                         <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
@@ -294,7 +294,7 @@
 
         <a
             href="{{ route('student.justifications') }}"
-            class="inline-flex min-h-10 items-center justify-center gap-2 rounded-xl border border-[#c9ead8] bg-white px-4 py-2.5 text-sm font-bold text-[#127257] transition hover:bg-[#effbf6] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
+            class="inline-flex min-h-10 cursor-pointer items-center justify-center gap-2 rounded-xl border border-[#c9ead8] bg-white px-4 py-2.5 text-sm font-bold text-[#127257] transition hover:bg-[#effbf6] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
         >
             Ver historial completo
             <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
@@ -479,7 +479,7 @@
 
                 <a
                     href="{{ route('student.classes') }}"
-                    class="inline-flex min-h-10 w-fit items-center justify-center gap-2 rounded-xl border border-[#c9ead8] bg-white px-4 py-2.5 text-sm font-bold text-[#127257] transition hover:bg-[#effbf6] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
+                    class="inline-flex min-h-10 w-fit cursor-pointer items-center justify-center gap-2 rounded-xl border border-[#c9ead8] bg-white px-4 py-2.5 text-sm font-bold text-[#127257] transition hover:bg-[#effbf6] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
                 >
                     Ver todas
                     <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
@@ -579,7 +579,7 @@
                         @if ($studentGroups->isNotEmpty())
                             <a
                                 href="{{ route('student.classes') }}"
-                                class="mt-5 inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-[#c9ead8] bg-white px-4 py-3 text-sm font-bold text-[#127257] transition hover:bg-[#effbf6] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
+                                class="mt-5 inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-xl border border-[#c9ead8] bg-white px-4 py-3 text-sm font-bold text-[#127257] transition hover:bg-[#effbf6] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
                             >
                                 Consultar mis clases
                                 <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
@@ -615,7 +615,7 @@
 
             <a
                 href="{{ route('student.justifications') }}"
-                class="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-xl border border-[#dcd2fb] bg-white px-4 py-3 text-sm font-bold text-[#7967b5] transition hover:bg-[#f1edff] focus:outline-none focus:ring-4 focus:ring-[#e9e3fb]"
+                class="inline-flex min-h-11 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl border border-[#dcd2fb] bg-white px-4 py-3 text-sm font-bold text-[#7967b5] transition hover:bg-[#f1edff] focus:outline-none focus:ring-4 focus:ring-[#e9e3fb]"
             >
                 Mis justificantes
                 <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">

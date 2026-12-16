@@ -6,7 +6,7 @@
 
     {{-- Fondo del modal --}}
     <div
-        class="fixed inset-0 bg-[#173d31]/50 backdrop-blur-sm"
+        class="fixed inset-0 cursor-pointer bg-[#173d31]/50 backdrop-blur-sm"
         onclick="document.getElementById('start-class-modal-{{ $classSession->id }}').classList.add('hidden')"
     ></div>
 
@@ -38,7 +38,7 @@
                     <button
                         type="button"
                         onclick="document.getElementById('start-class-modal-{{ $classSession->id }}').classList.add('hidden')"
-                        class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#e3eee8] bg-white text-xl text-[#789287] transition hover:border-[#b5ebd2] hover:bg-[#effbf6] hover:text-[#127257] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
+                        class="inline-flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#e3eee8] bg-white text-xl text-[#789287] transition hover:border-[#b5ebd2] hover:bg-[#effbf6] hover:text-[#127257] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
                         aria-label="Cerrar ventana"
                     >
                         &times;
@@ -261,7 +261,7 @@
                             <button
                                 type="submit"
                                 id="start-control-{{ $classSession->id }}"
-                                class="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-4 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:bg-[#127257] hover:shadow-md focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                                class="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-4 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:bg-[#127257] hover:shadow-md focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                             >
                                 <i data-lucide="scan-line" class="h-4 w-4"></i>
                                 Comenzar control
@@ -274,7 +274,7 @@
 
                             <button
                                 type="submit"
-                                class="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl border border-[#f0ceca] bg-white px-4 py-3.5 text-sm font-bold text-rose-700 transition hover:bg-rose-50 focus:outline-none focus:ring-4 focus:ring-rose-100"
+                                class="inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-2xl border border-[#f0ceca] bg-white px-4 py-3.5 text-sm font-bold text-rose-700 transition hover:bg-rose-50 focus:outline-none focus:ring-4 focus:ring-rose-100"
                             >
                                 <i data-lucide="circle-stop" class="h-4 w-4"></i>
                                 Cerrar clase

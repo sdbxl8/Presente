@@ -146,7 +146,7 @@
                     <button
                         id="student-scan-start"
                         type="button"
-                        class="inline-flex min-h-12 flex-1 items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:-translate-y-0.5 hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                        class="inline-flex min-h-12 flex-1 cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:-translate-y-0.5 hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                     >
                         <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/>
@@ -160,7 +160,7 @@
                         id="student-scan-stop"
                         type="button"
                         hidden
-                        class="inline-flex min-h-12 flex-1 items-center justify-center gap-2 rounded-2xl border border-[#e3eee8] bg-white px-5 py-3.5 text-sm font-bold text-[#466157] transition hover:border-[#f3cdca] hover:bg-[#fff0ef] hover:text-rose-700 focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
+                        class="inline-flex min-h-12 flex-1 cursor-pointer items-center justify-center gap-2 rounded-2xl border border-[#e3eee8] bg-white px-5 py-3.5 text-sm font-bold text-[#466157] transition hover:border-[#f3cdca] hover:bg-[#fff0ef] hover:text-rose-700 focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
                     >
                         <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                             <rect x="6" y="6" width="12" height="12" rx="2"/>

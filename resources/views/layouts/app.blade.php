@@ -17,7 +17,7 @@
         {{-- Navegación lateral de escritorio --}}
         <aside class="fixed inset-y-0 left-0 z-30 hidden w-72 flex-col border-r border-[#e4eee9] bg-white lg:flex">
             <div class="flex h-24 items-center border-b border-[#edf3ef] px-7">
-                <a href="{{ url('/') }}" class="group inline-flex items-center gap-3">
+                <a href="{{ url('/') }}" class="group inline-flex cursor-pointer items-center gap-3">
                     <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#168d6b] text-white shadow-lg shadow-emerald-900/10 transition group-hover:-translate-y-0.5">
                         <svg viewBox="0 0 32 32" class="h-7 w-7" fill="none" aria-hidden="true">
                             <path d="M10 5H7a2 2 0 0 0-2 2v3M22 5h3a2 2 0 0 1 2 2v3M5 22v3a2 2 0 0 0 2 2h3M27 22v3a2 2 0 0 1-2 2h-3" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
@@ -37,7 +37,16 @@
 
             <nav class="flex-1 space-y-2 px-4 py-3" aria-label="Navegación principal">
                 @if (auth()->user()->role === 'teacher')
-                    <a href="{{ route('home') }}" class="flex items-center gap-3 rounded-2xl bg-[#effbf6] px-4 py-3 text-sm font-semibold text-[#127257] ring-1 ring-inset ring-[#d8f5e7] transition hover:bg-[#e4f8ed]">
+                    @php($homeActive = request()->routeIs('home', 'teacher.dashboard'))
+                    <a
+                        href="{{ route('home') }}"
+                        @if ($homeActive) aria-current="page" @endif
+                        @class([
+                            'flex cursor-pointer items-center gap-3 rounded-2xl px-4 py-3 text-sm transition hover:bg-[#e4f8ed]',
+                            'bg-[#effbf6] font-semibold text-[#127257] ring-1 ring-inset ring-[#d8f5e7]' => $homeActive,
+                            'font-medium text-slate-500' => ! $homeActive,
+                        ])
+                    >
                         <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-white text-[#168d6b] shadow-sm">
                             <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="m3.5 10 8.5-7 8.5 7M5.5 9v11h13V9M9 20v-6h6v6"/>
@@ -64,7 +73,7 @@
         {{-- Cabecera --}}
         <header class="sticky top-0 z-20 border-b border-[#e4eee9]/90 bg-white/90 backdrop-blur-xl lg:h-24">
             <div class="flex h-16 items-center justify-between px-4 sm:px-6 lg:h-24 lg:px-9">
-                <a href="{{ url('/') }}" class="inline-flex items-center gap-2 text-lg font-extrabold tracking-tight text-[#127257] lg:hidden">
+                <a href="{{ url('/') }}" class="inline-flex cursor-pointer items-center gap-2 text-lg font-extrabold tracking-tight text-[#127257] lg:hidden">
                     <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-[#168d6b] text-white">
                         <svg viewBox="0 0 32 32" class="h-5 w-5" fill="none" aria-hidden="true">
                             <path d="M10 5H7a2 2 0 0 0-2 2v3M22 5h3a2 2 0 0 1 2 2v3M5 22v3a2 2 0 0 0 2 2h3M27 22v3a2 2 0 0 1-2 2h-3" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>

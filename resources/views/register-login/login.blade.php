@@ -10,7 +10,7 @@
             <div class="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full border border-[#bdebd3]"></div>
             <div class="pointer-events-none absolute -bottom-24 -left-16 h-80 w-80 rounded-full bg-[#c9f0dc]/70 blur-2xl"></div>
 
-            <a href="{{ url('/') }}" class="relative z-10 inline-flex w-fit items-center gap-3">
+            <a href="{{ url('/') }}" class="relative z-10 inline-flex w-fit cursor-pointer items-center gap-3">
                 <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#168d6b] text-white shadow-lg shadow-emerald-900/10">
                     <svg viewBox="0 0 32 32" class="h-7 w-7" fill="none" aria-hidden="true">
                         <path d="M10 5H7a2 2 0 0 0-2 2v3M22 5h3a2 2 0 0 1 2 2v3M5 22v3a2 2 0 0 0 2 2h3M27 22v3a2 2 0 0 1-2 2h-3"
@@ -77,7 +77,7 @@
         <main class="flex items-center justify-center px-5 py-10 sm:px-8 lg:px-12 xl:px-16">
             <div class="w-full max-w-md">
 
-                <a href="{{ url('/') }}" class="mb-9 inline-flex items-center gap-3 lg:hidden">
+                <a href="{{ url('/') }}" class="mb-9 inline-flex cursor-pointer items-center gap-3 lg:hidden">
                     <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#168d6b] text-white">
                         <span class="text-xl font-bold">P</span>
                     </span>
@@ -149,7 +149,7 @@
 
                         <button
                             type="submit"
-                            class="flex w-full items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-4 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:-translate-y-0.5 hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#5dc9a0]/30"
+                            class="flex w-full cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-4 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:-translate-y-0.5 hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#5dc9a0]/30"
                         >
                             Iniciar sesión
                             <i data-lucide="arrow-right" class="h-4 w-4"></i>
@@ -164,7 +164,7 @@
 
                     <a
                         href="{{ route('register') }}"
-                        class="flex w-full items-center justify-center rounded-2xl border border-[#dce8e2] bg-white px-4 py-3.5 text-sm font-bold text-[#466157] transition hover:border-[#b9e6d1] hover:bg-[#f3fbf6]"
+                        class="flex w-full cursor-pointer items-center justify-center rounded-2xl border border-[#dce8e2] bg-white px-4 py-3.5 text-sm font-bold text-[#466157] transition hover:border-[#b9e6d1] hover:bg-[#f3fbf6]"
                     >
                         Registrarse
                     </a>

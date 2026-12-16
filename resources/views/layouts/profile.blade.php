@@ -105,7 +105,7 @@
                     <button
                         type="button"
                         id="profile-photo-button"
-                        class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-[#168d6b] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                        class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-xl bg-[#168d6b] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                     >
                         <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M12 16V4m0 0L8 8m4-4 4 4M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/>
@@ -117,7 +117,7 @@
                         type="submit"
                         id="profile-photo-save"
                         hidden
-                        class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-[#168d6b] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                        class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-xl bg-[#168d6b] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                     >
                         Guardar foto
                     </button>
@@ -126,7 +126,7 @@
                         type="button"
                         id="profile-photo-reset"
                         hidden
-                        class="inline-flex min-h-11 items-center justify-center rounded-xl border border-[#e3eee8] bg-white px-4 py-2.5 text-sm font-bold text-[#466157] transition hover:bg-[#f7fbf8] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
+                        class="inline-flex min-h-11 cursor-pointer items-center justify-center rounded-xl border border-[#e3eee8] bg-white px-4 py-2.5 text-sm font-bold text-[#466157] transition hover:bg-[#f7fbf8] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
                     >
                         Descartar
                     </button>
@@ -199,7 +199,7 @@
                             <div class="flex w-full flex-wrap gap-2 sm:w-auto sm:shrink-0">
                                 <button
                                     type="button"
-                                    class="inline-flex min-h-10 flex-1 items-center justify-center rounded-xl border border-[#e3eee8] bg-white px-4 py-2 text-sm font-bold text-[#466157] transition hover:border-[#b5ebd2] hover:bg-[#effbf6] hover:text-[#127257] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7] sm:flex-none"
+                                    class="inline-flex min-h-10 flex-1 cursor-pointer items-center justify-center rounded-xl border border-[#e3eee8] bg-white px-4 py-2 text-sm font-bold text-[#466157] transition hover:border-[#b5ebd2] hover:bg-[#effbf6] hover:text-[#127257] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7] sm:flex-none"
                                     data-profile-edit
                                 >
                                     Editar
@@ -207,7 +207,7 @@
 
                                 <button
                                     type="submit"
-                                    class="hidden min-h-10 flex-1 items-center justify-center rounded-xl bg-[#168d6b] px-4 py-2 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2] sm:flex-none"
+                                    class="hidden min-h-10 flex-1 cursor-pointer items-center justify-center rounded-xl bg-[#168d6b] px-4 py-2 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2] sm:flex-none"
                                     data-profile-save
                                 >
                                     Guardar
@@ -215,7 +215,7 @@
 
                                 <button
                                     type="button"
-                                    class="hidden min-h-10 flex-1 items-center justify-center rounded-xl border border-[#e3eee8] bg-white px-4 py-2 text-sm font-bold text-[#466157] transition hover:bg-[#f7fbf8] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7] sm:flex-none"
+                                    class="hidden min-h-10 flex-1 cursor-pointer items-center justify-center rounded-xl border border-[#e3eee8] bg-white px-4 py-2 text-sm font-bold text-[#466157] transition hover:bg-[#f7fbf8] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7] sm:flex-none"
                                     data-profile-cancel
                                 >
                                     Cancelar

@@ -37,7 +37,7 @@
     >
         <a
             href="{{ route('profile.edit') }}"
-            class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold text-[#355448] transition-colors duration-150 hover:bg-[#edf8f2] hover:text-[#127257] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#d9f2e8]"
+            class="flex cursor-pointer items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold text-[#355448] transition-colors duration-150 hover:bg-[#edf8f2] hover:text-[#127257] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#d9f2e8]"
         >
             <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#e8f6ee] text-[#168d6b]">
                 <i data-lucide="user-round" class="h-4 w-4"></i>
@@ -53,7 +53,7 @@
 
             <button
                 type="submit"
-                class="flex w-full items-center gap-3 rounded-xl px-3 py-3 text-left text-sm font-semibold text-[#b84b4b] transition-colors duration-150 hover:bg-[#fff1ef] hover:text-[#9f3737] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#ffe0dc]"
+                class="flex w-full cursor-pointer items-center gap-3 rounded-xl px-3 py-3 text-left text-sm font-semibold text-[#b84b4b] transition-colors duration-150 hover:bg-[#fff1ef] hover:text-[#9f3737] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#ffe0dc]"
             >
                 <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#fff1ef] text-[#c75c54]">
                     <i data-lucide="log-out" class="h-4 w-4"></i>

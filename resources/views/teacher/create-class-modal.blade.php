@@ -7,7 +7,7 @@
 >
     {{-- Fondo oscuro --}}
     <div
-        class="fixed inset-0 bg-[#173d31]/50 backdrop-blur-sm"
+        class="fixed inset-0 cursor-pointer bg-[#173d31]/50 backdrop-blur-sm"
         onclick="document.getElementById('create-class-modal').classList.add('hidden')"
     ></div>
 
@@ -41,7 +41,7 @@
                     <button
                         type="button"
                         onclick="document.getElementById('create-class-modal').classList.add('hidden')"
-                        class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#e3eee8] bg-white text-xl text-[#789287] transition hover:border-[#b5ebd2] hover:bg-[#effbf6] hover:text-[#127257] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
+                        class="inline-flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#e3eee8] bg-white text-xl text-[#789287] transition hover:border-[#b5ebd2] hover:bg-[#effbf6] hover:text-[#127257] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
                         aria-label="Cerrar ventana"
                     >
                         &times;
@@ -74,7 +74,7 @@
                             name="group_id"
                             required
                             onchange="filterSubjects()"
-                            class="w-full rounded-2xl border border-[#dce8e2] bg-[#f8fbf9] px-4 py-3.5 text-sm text-[#29483b] outline-none transition focus:border-[#5dc9a0] focus:bg-white focus:ring-4 focus:ring-[#5dc9a0]/15"
+                            class="w-full cursor-pointer rounded-2xl border border-[#dce8e2] bg-[#f8fbf9] px-4 py-3.5 text-sm text-[#29483b] outline-none transition focus:border-[#5dc9a0] focus:bg-white focus:ring-4 focus:ring-[#5dc9a0]/15"
                         >
                             <option value="">Selecciona un grupo</option>
 
@@ -102,7 +102,7 @@
                             name="subject_id"
                             required
                             disabled
-                            class="w-full rounded-2xl border border-[#dce8e2] bg-[#f8fbf9] px-4 py-3.5 text-sm text-[#29483b] outline-none transition focus:border-[#5dc9a0] focus:bg-white focus:ring-4 focus:ring-[#5dc9a0]/15 disabled:cursor-not-allowed disabled:bg-[#f1f5f2] disabled:text-[#9aaea4]"
+                            class="w-full cursor-pointer rounded-2xl border border-[#dce8e2] bg-[#f8fbf9] px-4 py-3.5 text-sm text-[#29483b] outline-none transition focus:border-[#5dc9a0] focus:bg-white focus:ring-4 focus:ring-[#5dc9a0]/15 disabled:cursor-not-allowed disabled:bg-[#f1f5f2] disabled:text-[#9aaea4]"
                         >
                             <option value="">Primero selecciona un grupo</option>
 
@@ -137,7 +137,7 @@
                             name="date"
                             type="date"
                             required
-                            class="w-full min-w-0 rounded-2xl border border-[#dce8e2] bg-[#f8fbf9] px-3 py-3.5 text-sm text-[#29483b] outline-none transition focus:border-[#5dc9a0] focus:bg-white focus:ring-4 focus:ring-[#5dc9a0]/15"
+                            class="w-full min-w-0 cursor-pointer rounded-2xl border border-[#dce8e2] bg-[#f8fbf9] px-3 py-3.5 text-sm text-[#29483b] outline-none transition focus:border-[#5dc9a0] focus:bg-white focus:ring-4 focus:ring-[#5dc9a0]/15"
                         >
                     </div>
 
@@ -158,7 +158,7 @@
                             name="start_time"
                             type="time"
                             required
-                            class="w-full min-w-0 rounded-2xl border border-[#dce8e2] bg-[#f8fbf9] px-3 py-3.5 text-sm text-[#29483b] outline-none transition focus:border-[#5dc9a0] focus:bg-white focus:ring-4 focus:ring-[#5dc9a0]/15"
+                            class="w-full min-w-0 cursor-pointer rounded-2xl border border-[#dce8e2] bg-[#f8fbf9] px-3 py-3.5 text-sm text-[#29483b] outline-none transition focus:border-[#5dc9a0] focus:bg-white focus:ring-4 focus:ring-[#5dc9a0]/15"
                         >
                     </div>
 
@@ -176,7 +176,7 @@
                             name="end_time"
                             type="time"
                             required
-                            class="w-full min-w-0 rounded-2xl border border-[#dce8e2] bg-[#f8fbf9] px-3 py-3.5 text-sm text-[#29483b] outline-none transition focus:border-[#5dc9a0] focus:bg-white focus:ring-4 focus:ring-[#5dc9a0]/15"
+                            class="w-full min-w-0 cursor-pointer rounded-2xl border border-[#dce8e2] bg-[#f8fbf9] px-3 py-3.5 text-sm text-[#29483b] outline-none transition focus:border-[#5dc9a0] focus:bg-white focus:ring-4 focus:ring-[#5dc9a0]/15"
                         >
                     </div>
 
@@ -186,7 +186,7 @@
                 <div class="border-t border-[#edf3ef] pt-5">
                     <button
                         type="submit"
-                        class="flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:bg-[#127257] hover:shadow-md focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                        class="flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:bg-[#127257] hover:shadow-md focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                     >
                         <svg
                             viewBox="0 0 24 24"

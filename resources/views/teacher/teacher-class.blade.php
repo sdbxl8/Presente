@@ -36,7 +36,7 @@
                 <button
                     type="button"
                     onclick="document.getElementById('create-class-modal').classList.remove('hidden')"
-                    class="inline-flex min-h-12 w-full shrink-0 items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:-translate-y-0.5 hover:bg-[#127257] hover:shadow-md focus:outline-none focus:ring-4 focus:ring-[#b5ebd2] sm:w-auto"
+                    class="inline-flex min-h-12 w-full shrink-0 cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-900/10 transition hover:-translate-y-0.5 hover:bg-[#127257] hover:shadow-md focus:outline-none focus:ring-4 focus:ring-[#b5ebd2] sm:w-auto"
                 >
                     <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/>
@@ -154,7 +154,7 @@
 
                                 <button
                                     type="submit"
-                                    class="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-[#f0ceca] bg-white px-4 py-2.5 text-sm font-bold text-rose-700 transition hover:bg-rose-50 focus:outline-none focus:ring-4 focus:ring-rose-100 sm:w-auto"
+                                    class="inline-flex min-h-11 w-full cursor-pointer items-center justify-center gap-2 rounded-xl border border-[#f0ceca] bg-white px-4 py-2.5 text-sm font-bold text-rose-700 transition hover:bg-rose-50 focus:outline-none focus:ring-4 focus:ring-rose-100 sm:w-auto"
                                     aria-label="Borrar clase"
                                 >
                                     <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
@@ -168,7 +168,7 @@
                             <button
                                 type="button"
                                 onclick="document.getElementById('start-class-modal-{{ $class->id }}').classList.remove('hidden')"
-                                class="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-[#168d6b] px-4 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2] sm:w-auto"
+                                class="inline-flex min-h-11 w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-[#168d6b] px-4 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2] sm:w-auto"
                             >
                                 <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M4 9V5h4M20 9V5h-4M4 15v4h4M20 15v4h-4"/>
@@ -206,7 +206,7 @@
                     <button
                         type="button"
                         onclick="document.getElementById('create-class-modal').classList.remove('hidden')"
-                        class="mt-6 inline-flex min-h-11 items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                        class="mt-6 inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#168d6b] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#127257] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                     >
                         <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/>

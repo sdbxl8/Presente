@@ -181,7 +181,7 @@
                                 <button
                                     type="button"
                                     onclick="document.getElementById('teacher-profile-modal-{{ $teacher->id }}').classList.remove('hidden')"
-                                    class="flex min-h-[6.5rem] w-full items-center gap-3 rounded-2xl border border-[#c9ead8] bg-[#effbf6] p-4 text-left transition hover:border-[#83dbb8] hover:bg-[#e4f8ed] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
+                                    class="flex min-h-[6.5rem] w-full cursor-pointer items-center gap-3 rounded-2xl border border-[#c9ead8] bg-[#effbf6] p-4 text-left transition hover:border-[#83dbb8] hover:bg-[#e4f8ed] focus:outline-none focus:ring-4 focus:ring-[#b5ebd2]"
                                     aria-haspopup="dialog"
                                     aria-controls="teacher-profile-modal-{{ $teacher->id }}"
                                 >
@@ -270,7 +270,7 @@
             aria-labelledby="teacher-profile-title-{{ $teacher->id }}"
         >
             <div
-                class="fixed inset-0 bg-[#173d31]/50 backdrop-blur-sm"
+                class="fixed inset-0 cursor-pointer bg-[#173d31]/50 backdrop-blur-sm"
                 onclick="document.getElementById('teacher-profile-modal-{{ $teacher->id }}').classList.add('hidden')"
             ></div>
 
@@ -298,7 +298,7 @@
                             <button
                                 type="button"
                                 onclick="document.getElementById('teacher-profile-modal-{{ $teacher->id }}').classList.add('hidden')"
-                                class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#e3eee8] bg-white text-xl text-[#789287] transition hover:border-[#b5ebd2] hover:bg-[#effbf6] hover:text-[#127257] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
+                                class="inline-flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#e3eee8] bg-white text-xl text-[#789287] transition hover:border-[#b5ebd2] hover:bg-[#effbf6] hover:text-[#127257] focus:outline-none focus:ring-4 focus:ring-[#d8f5e7]"
                                 aria-label="Cerrar perfil del profesor"
                             >
                                 &times;
